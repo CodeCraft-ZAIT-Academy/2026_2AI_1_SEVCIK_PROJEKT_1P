@@ -34,6 +34,7 @@
 .house{
     width: 32px;
     height: 30px;
+    margin-top: -1px;
 }
 .houseback{
     width: 35px;
@@ -116,7 +117,7 @@
     display: flex;
     gap: 20px;
     position: absolute;
-    left: 325px;
+    left: 415px;
     top: 90px;
 }
 .user1{
@@ -169,7 +170,7 @@
 .stred{
     display: flex;
     margin-top: 220px;
-    margin-left: 300px;
+    margin-left: 400px;
     flex-direction: column-reverse;
     gap: 10px;
 
@@ -192,7 +193,6 @@
     color: white;
     font-family: 'Roboto', sans-serif;
     font-size: 15px;
-    font-weight: 600;
 }
 .post-time{
     color: darkgrey;
@@ -220,11 +220,9 @@
 }
 .postpanel2{
     display: flex;
-    align-items: center;
-    width: 600px;
     position: absolute;
     bottom: 170px;
-    gap: 10px;
+    gap: 4px;
 }
 .like{
     width: 30px;
@@ -282,4 +280,59 @@
 }
 .save:active{
     transform: scale(0.95);
+}
+.post-bio{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    position: absolute;
+    bottom: 140px;
+}
+.verified{
+    width: 15px;
+    height: 15px;
+}
+.navrhy-text{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1000px;
+    margin-top: -620px;
+    gap: 150px;
+}
+.navrhy-text1{
+    font-size: 11px;
+    cursor: pointer;
+}
+.navrhy-text1:hover{
+    color: grey;
+}
+.spravy-right{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #242424;
+    width: 200px;
+    height: 50px;
+    border-radius: 100px;
+    border: rgb(60, 60, 60) 1px solid;
+    cursor: pointer;
+    margin-left: 1650px;
+    margin-top: 720px;
+}
+.spravy2{
+    width: 35px;
+    margin-top: -3px;
+}
+.spravy-right-text, .spravy2{
+    margin-left: 10px;
+}
+.spravy-right:hover{
+    background-color: #393939;
 }
