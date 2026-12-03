@@ -1,3 +1,7 @@
+a{
+    text-decoration: none;
+    color: inherit;
+}
 .instagram{
     position: fixed;
     width: 30px;
@@ -203,14 +207,18 @@
 .follow{
     width: 80px;
     height: 30px;
-    margin-left: 365px;
     border: none;
     border-radius: 5px;
     color: white;
     background-color: #242424;
     font-family: 'Roboto', sans-serif;
     font-weight: bold;
+    position: relative;
+    left: 365px;
     cursor: pointer;
+
+
+
 }
 .follow:hover{
     background-color: #393939;
@@ -303,6 +311,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+
     margin-left: 750px;
     margin-top: -620px;
     gap: 150px;
@@ -342,7 +351,7 @@
     display: flex;
     flex-direction: column;
     gap: 20px;
-    margin-left: 650px;
+    margin-left: 645px;
     margin-top: 20px;
 }
 .navrhy-user{
@@ -380,4 +389,29 @@
 }
 .navrhy-user-button:hover{
     color:  rgb(151, 179, 255);
+}
+.stories-vrchnypanel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1740px;
+    margin-top: -10px;
+}
+.stories-logo{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+.stories-X{
+    width: 35px;
+    cursor: pointer;
+}
+.stories-stred{
+    display: flex;
+    justify-content: center;
+    margin-top: -35px;
+}
+.stories-blur{
+    width: 500px;
+    height: 850px;
+    border-radius: 10px;
 }
