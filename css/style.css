@@ -404,22 +404,44 @@ a{
 .stories-X{
     width: 35px;
     cursor: pointer;
+    transition: transform 0.1s ease;
+}
+.stories-X:hover{
+    transform: scale(1.05);
+}
+.stories-X:active{
+    transform: scale(0.95);
 }
 .stories-stred{
     display: flex;
     justify-content: center;
     margin-top: -40px;
 }
-.stories-ram{
-    width: 508px;
-    height: 903px;
-    border-radius: 10px;
-    overflow: hidden;
+.storie-1{
+    position: relative;
+    width: 500px;
+    height: 900px;
+    box-shadow: 0 4px 15px rgb(15, 15, 15);
 }
-.stories-blur{
+.storie-1-img{
     width: 100%;
     height: 100%;
     border-radius: 10px;
-    filter: blur(7px);
-    transform: scale(1.1);
+    object-fit: cover;
+}
+.storie-fade-1{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(to bottom, rgba(25, 25, 25, 0.9), rgba(0, 0, 0, 0));
+}
+.storie-fade-2{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(to top, rgba(25, 25, 25, 0.9), rgba(0, 0, 0, 0));
 }
