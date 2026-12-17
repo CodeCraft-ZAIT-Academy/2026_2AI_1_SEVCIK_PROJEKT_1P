@@ -311,7 +311,6 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
-
     margin-left: 750px;
     margin-top: -620px;
     gap: 150px;
@@ -516,6 +515,7 @@ a{
     width: 100px;
     margin-top: 25px;
     gap: 8px;
+    cursor: pointer;
 }
 .plus-kruh {
     width: 70px;
@@ -525,11 +525,74 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
     border: #0b0e0f 3px solid;
     outline: #242424 3px solid;
 }
 .plus-img{
     width: 50px;
     height: 50px;
+}
+.profil-spodok{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.line-2{
+    background-color: #242424;
+    width: 1500px;
+    height: 1px;
+    margin-top: 10px;
+}
+.line-3{
+    background-color: white;
+    width: 60px;
+    height: 2px;
+    margin-top: -2px;
+}
+.kocka-img{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.profil-text{
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    gap: 18px;
+}
+.profil-button{
+    color: rgb(114, 152, 255);
+    font-size: 14px;
+    cursor: pointer;
+}
+.profil-button:hover{
+    color: rgb(151, 179, 255);
+    text-decoration: rgb(151, 179, 255) underline;
+}
+.spodny-text-1{
+    color: grey;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 110px;
+}
+.spodny-text-2{
+    color: grey;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 20px;
+}
+.slovo{
+    cursor: pointer;
+}
+.slovo:hover{
+    text-decoration: grey underline;
 }
