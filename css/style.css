@@ -509,3 +509,27 @@ a{
 .stats-button:active{
     transform: scale(0.99);
 }
+.plus-obal{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100px;
+    margin-top: 25px;
+    gap: 8px;
+}
+.plus-kruh {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #242424;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: #0b0e0f 3px solid;
+    outline: #242424 3px solid;
+}
+.plus-img{
+    width: 50px;
+    height: 50px;
+}
