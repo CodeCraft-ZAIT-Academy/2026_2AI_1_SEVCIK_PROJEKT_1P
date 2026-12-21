@@ -11,7 +11,7 @@ a{
     margin-left: 8px;
 }
 .instagram:hover{
-    background-color: #242424;
+    background-color: #192022;
     border-radius: 10px;
 }
 .text{
@@ -49,7 +49,7 @@ a{
     justify-content: center;
 }
 .houseback:hover{
-    background-color: #242424;
+    background-color: #192022;
 }
 .spravy{
     width: 32px;
@@ -64,7 +64,7 @@ a{
     justify-content: center;
 }
 .spravyback:hover{
-    background-color: #242424;
+    background-color: #192022;
 }
 .pfp{
     border-radius: 50%;
@@ -80,7 +80,7 @@ a{
     justify-content: center;
 }
 .pfpback:hover{
-    background-color: #242424;
+    background-color: #192022;
 }
 .viac{
     width: 37px;
@@ -96,7 +96,7 @@ a{
     margin-top: 370px;
 }
 .viacback:hover{
-    background-color: #242424;
+    background-color: #192022;
 }
 .lavypanel{
     position: fixed;
@@ -111,7 +111,7 @@ a{
     cursor: pointer;
 }
 .line{
-    background-color: #242424;
+    background-color: #192022;
     width: 1100px;
     height: 1px;
     margin-left: 317px;
@@ -210,18 +210,15 @@ a{
     border: none;
     border-radius: 5px;
     color: white;
-    background-color: #242424;
+    background-color: #192022;
     font-family: 'Roboto', sans-serif;
     font-weight: bold;
     position: relative;
     left: 365px;
     cursor: pointer;
-
-
-
 }
 .follow:hover{
-    background-color: #393939;
+    background-color: #222b2e;
 }
 .scrool{
     height: 1000px;
@@ -325,11 +322,11 @@ a{
 .spravy-right{
     display: flex;
     align-items: center;
-    background-color: #242424;
+    background-color: #192022;
     width: 200px;
     height: 50px;
     border-radius: 100px;
-    border: rgb(60, 60, 60) 1px solid;
+    border: #293336 1px solid;
     cursor: pointer;
     position: fixed;
     left: 1670px;
@@ -343,7 +340,7 @@ a{
     margin-left: 8px;
 }
 .spravy-right:hover{
-    background-color: #393939;
+    background-color: #222b2e;
 }
 
 .navrhy-user-full{
@@ -490,7 +487,7 @@ a{
     border-radius: 50%;
 }
 .stats-button{
-    background-color: #242424;
+    background-color: #192022;
     width: 680px;
     height: 40px;
     border-radius: 10px;
@@ -503,7 +500,7 @@ a{
     transition: transform 0.1s ease;
 }
 .stats-button:hover{
-    background-color: #393939;
+    background-color: #222b2e;
 }
 .stats-button:active{
     transform: scale(0.99);
@@ -521,12 +518,12 @@ a{
     width: 70px;
     height: 70px;
     border-radius: 50%;
-    background-color: #242424;
+    background-color: #192022;
     display: flex;
     align-items: center;
     justify-content: center;
     border: #0b0e0f 3px solid;
-    outline: #242424 3px solid;
+    outline: #192022 3px solid;
 }
 .plus-img{
     width: 50px;
@@ -538,7 +535,7 @@ a{
     align-items: center;
 }
 .line-2{
-    background-color: #242424;
+    background-color: #192022;
     width: 1500px;
     height: 1px;
     margin-top: 10px;
@@ -595,4 +592,108 @@ a{
 }
 .slovo:hover{
     text-decoration: grey underline;
+}
+.stats-full{
+    margin-left: 80px;
+    padding: 24px;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+.stats-vrch-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.stats-spat{
+    display: flex;
+    background-color: #14191b;
+    color: darkgray;
+    font-size: 13px;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 120px;
+    border: #293336 1px solid;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.stats-spat:hover{
+    background-color: #222b2e;
+}
+.stats-riadok{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.stats-meno{
+    display: flex;
+    background-color: #14191b;
+    color: darkgray;
+    font-size: 12px;
+    align-items: center;
+    justify-content: center;
+    height: 25px;
+    width: 80px;
+    border: #293336 1px solid;
+    border-radius: 25px;
+}
+.stats-text{
+    color: darkgrey;
+    font-size: 13px;
+    margin-top: -10px;
+}
+.stats-cas{
+    display: flex;
+    background-color: #14191b;
+    color: darkgray;
+    font-size: 13px;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 130px;
+    border: #293336 1px solid;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+.stats-okna{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 30px;
+}
+.stats-okno{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 24px;
+    background-color: #14191b;
+    width: 402px;
+    height: 125px;
+    border: #293336 1px solid;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgb(8, 8, 8);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+.stats-okno:hover{
+    border: rgb(114, 152, 255) 1px solid;
+    transform: translateY(-5px);
+}
+.stats-okno-nazov{
+    font-size: 13px;
+    color: darkgray;
+}
+.stats-okno-cislo{
+    font-size: 30px;
+    font-weight: bold;
+}
+.stats-okno-plus{
+    font-size: 12px;
+    color: rgb(0, 167, 0);
+}
+.stats-okno-neutral{
+    font-size: 12px;
+    color: darkgray;
 }
