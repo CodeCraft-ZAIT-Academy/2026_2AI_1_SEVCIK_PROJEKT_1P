@@ -467,7 +467,7 @@ a{
     cursor: pointer;
 }
 .instagram-2-back:hover{
-    background-color: #242424;
+    background-color: #192022;
 }
 .profil-vrch{
     color: white;
@@ -618,7 +618,7 @@ a{
     cursor: pointer;
 }
 .stats-spat:hover{
-    background-color: #222b2e;
+    background-color: #1a2022;
 }
 .stats-riadok{
     display: flex;
@@ -691,9 +691,65 @@ a{
 }
 .stats-okno-plus{
     font-size: 12px;
-    color: rgb(0, 167, 0);
+    color: rgb(0, 255, 85);
 }
 .stats-okno-neutral{
     font-size: 12px;
     color: darkgray;
+}
+.stats-spodok{
+    margin-top: 40px;
+    margin-right: 20px;
+}
+.stats-tabulka-full{
+    background-color: #14191b;
+    border: #293336 1px solid;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgb(8, 8, 8);
+    overflow: hidden;
+}
+.stats-tabulka{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+.stats-tabulka thead{
+    background-color: #191f22;
+    border-bottom: #24292b 1px solid;
+}
+.stats-tabulka th{
+    color: #9ca3af;
+    padding: 14px;
+    font-size: 12px;
+}
+.stats-tabulka tbody tr{
+    border-top: 1px solid #1e2427;
+    transition: background-color 0.15s ease;
+    cursor: pointer;
+}
+.stats-tabulka tbody tr:hover{
+    background-color: #1a2022;
+}
+.stats-tabulka td{
+    padding: 15px;
+}
+.stats-tabulka-nazov{
+    font-size: 15px;
+    font-weight: bold;
+}
+.stats-tabulka-cislo{
+    font-size: 17px;
+    font-weight: bold;
+}
+.stats-tabulka-plus{
+    color: rgb(0, 255, 85);
+    font-size: 15px;
+}
+.stats-tabulka-percento{
+    color: lightgray;
+    font-size: 15px;
+}
+.stats-tabulka-popis{
+    color: darkgrey;
+    font-size: 15px;
 }
