@@ -9,10 +9,12 @@ a{
     padding: 5px;
     cursor: pointer;
     margin-left: 8px;
+    border-radius: 10px;
+    transition: background-color 0.15s ease, transform 0.15s ease;
 }
 .instagram:hover{
     background-color: #192022;
-    border-radius: 10px;
+    transform: scale(1.05);
 }
 .text{
     display: flex;
@@ -47,6 +49,7 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.15s ease;
 }
 .houseback:hover{
     background-color: #192022;
@@ -62,6 +65,7 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.15s ease;
 }
 .spravyback:hover{
     background-color: #192022;
@@ -78,6 +82,7 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.15s ease;
 }
 .pfpback:hover{
     background-color: #192022;
@@ -94,6 +99,7 @@ a{
     align-items: center;
     justify-content: center;
     margin-top: 370px;
+    transition: background-color 0.15s ease;
 }
 .viacback:hover{
     background-color: #192022;
@@ -147,6 +153,7 @@ a{
     align-items: center;
     gap: 10px;
     cursor: pointer;
+    transition: transform 0.1s ease;
 }
 .user2:active, .user3:active, .user4:active, .user5:active, .user6:active{
     transform: scale(0.95);
@@ -232,6 +239,7 @@ a{
 .like{
     width: 30px;
     height: 20px;
+    transition: transform 0.1s ease;
 }
 .like-text{
     color: white;
@@ -245,7 +253,7 @@ a{
     cursor: pointer;
 }
 .like:hover{
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
 .like:active{
     transform: scale(0.95);
@@ -253,6 +261,7 @@ a{
 .repost{
     width: 27px;
     height: 24px;
+    transition: transform 0.1s ease;
 }
 .repost-text{
     color: white;
@@ -274,6 +283,7 @@ a{
 .save{
     width: 27px;
     height: 31px;
+    transition: transform 0.1s ease;
 }
 .save-back{
     display: flex;
@@ -389,16 +399,17 @@ a{
 .stories-vrchnypanel{
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 1740px;
+    justify-content: space-between;
     margin-top: -10px;
 }
 .stories-logo{
     color: white;
     font-family: 'Roboto', sans-serif;
+    margin-left: 10px;
 }
 .stories-X{
     width: 35px;
+    margin-right: 5px;
     cursor: pointer;
     transition: transform 0.1s ease;
 }
@@ -417,7 +428,6 @@ a{
     position: relative;
     width: 500px;
     height: 900px;
-    box-shadow: 0 4px 15px rgb(15, 15, 15);
 }
 .storie-1-img{
     width: 100%;
@@ -430,16 +440,72 @@ a{
     top: 0;
     left: 0;
     width: 100%;
-    height: 120px;
-    background: linear-gradient(to bottom, rgba(25, 25, 25, 0.9), rgba(0, 0, 0, 0));
+    height: 130px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom, rgba(34, 34, 34, 0.9), rgba(0, 0, 0, 0));
 }
 .storie-fade-2{
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 150px;
-    background: linear-gradient(to top, rgba(25, 25, 25, 0.9), rgba(0, 0, 0, 0));
+    height: 130px;
+    border-radius: 10px;
+    background: linear-gradient(to top, rgba(22, 22, 22, 0.9), rgba(0, 0, 0, 0));
+}
+.storie-bar{
+    position: absolute;
+    top: 45px;
+}
+.line-4{
+    opacity: 30%;
+    background-color: white;
+    width: 450px;
+    height: 2px;
+}
+.storie-pfp{
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+}
+.storie-rad{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.storie-icons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 250px;
+}
+.storie-icons svg{
+    transition: transform 0.15s ease;
+}
+.storie-icons svg:hover{
+    transform: scale(1.05);
+}
+.storie-icons svg:active{
+    transform: scale(0.95);
+}
+.storie-like{
+    width: 35px;
+    height: 25px;
+    transition: transform 0.15s ease;
+    cursor: pointer;
+    position: absolute;
+    top: 835px;
+    left: 425px;
+}
+.storie-like:hover{
+    transform: scale(1.05);
+}
+.storie-like:active{
+    transform: scale(0.95);
 }
 .lavypanel-2{
     position: fixed;
@@ -465,9 +531,11 @@ a{
     top: 24px;
     left: 16px;
     cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
 }
 .instagram-2-back:hover{
     background-color: #192022;
+    transform: scale(1.05);
 }
 .profil-vrch{
     color: white;
