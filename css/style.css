@@ -468,7 +468,7 @@ a{
     height: 37px;
     border-radius: 50%;
 }
-.storie-rad{
+.storie-vrchny-rad{
     color: white;
     font-family: 'Roboto', sans-serif;
     font-size: 14px;
@@ -492,20 +492,108 @@ a{
 .storie-icons svg:active{
     transform: scale(0.95);
 }
+.storie-spodny-rad{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 775px;
+}
+.storie-input{
+    width: 100%;
+    max-width: 400px;
+    height: 35px;
+    padding: 0 15px;
+    background-color: transparent;
+    border: rgb(175, 175, 175) 1px solid;
+    color: rgb(197, 197, 197);
+    border-radius: 22px;
+    outline: none;
+}
+.storie-input::placeholder{
+    color: rgb(175, 175, 175);
+}
 .storie-like{
     width: 35px;
-    height: 25px;
+    height: 24px;
     transition: transform 0.15s ease;
     cursor: pointer;
-    position: absolute;
-    top: 835px;
-    left: 425px;
 }
 .storie-like:hover{
     transform: scale(1.05);
 }
 .storie-like:active{
     transform: scale(0.95);
+}
+.sipka-right, .sipka-left{
+    position: absolute;
+    top: 50%;
+    width: 26px;
+    height: 26px;
+    background-color: white;
+    opacity: 25%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.sipka-right:hover, .sipka-left:hover{
+    opacity: 100%;
+    transform: scale(1.05);
+}
+.sipka-right{
+    right: 660px;
+}
+.stories-right{
+    position: absolute;
+    right: 225px;
+    top: 200px;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+.stories-right:active{
+    transform: scale(0.95);
+}
+.storie-2{
+    width: 325px;
+    height: 585px;
+    border-radius: 10px;
+    object-fit: cover;
+    opacity: 25%;
+}
+.storie-right-pfp{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    position: absolute;
+    top: 250px;
+    right: 120px;
+}
+.storie-right-img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.storie-right-border{
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    border: grey 3px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.storie-right-name{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
 }
 .lavypanel-2{
     position: fixed;
