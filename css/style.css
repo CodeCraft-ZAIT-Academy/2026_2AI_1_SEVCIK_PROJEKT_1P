@@ -449,9 +449,9 @@ a{
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 130px;
+    height: 150px;
     border-radius: 10px;
-    background: linear-gradient(to top, rgba(22, 22, 22, 0.9), rgba(0, 0, 0, 0));
+    background: linear-gradient(to top, rgba(17, 17, 17, 0.9), rgba(0, 0, 0, 0));
 }
 .storie-bar{
     position: absolute;
@@ -549,6 +549,9 @@ a{
 .sipka-right{
     right: 660px;
 }
+.sipka-left{
+    left: 660px;
+}
 .stories-right{
     position: absolute;
     right: 225px;
@@ -556,7 +559,14 @@ a{
     cursor: pointer;
     transition: transform 0.15s ease;
 }
-.stories-right:active{
+.stories-left{
+    position: absolute;
+    left: 225px;
+    top: 200px;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+.stories-right:active, .stories-left:active{
     transform: scale(0.95);
 }
 .storie-2{
@@ -564,7 +574,7 @@ a{
     height: 585px;
     border-radius: 10px;
     object-fit: cover;
-    opacity: 25%;
+    opacity: 35%;
 }
 .storie-right-pfp{
     display: flex;
@@ -575,12 +585,21 @@ a{
     top: 250px;
     right: 120px;
 }
-.storie-right-img{
+.storie-left-pfp{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    position: absolute;
+    top: 250px;
+    left: 120px;
+}
+.storie-right-img, .storie-left-img{
     width: 70px;
     height: 70px;
     border-radius: 50%;
 }
-.storie-right-border{
+.storie-right-border, .storie-left-border{
     width: 78px;
     height: 78px;
     border-radius: 50%;
@@ -589,7 +608,7 @@ a{
     align-items: center;
     justify-content: center;
 }
-.storie-right-name{
+.storie-right-name, .storie-left-name{
     color: white;
     font-family: 'Roboto', sans-serif;
     font-size: 15px;
