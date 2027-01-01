@@ -4,11 +4,14 @@ a{
 }
 .instagram{
     position: fixed;
-    width: 30px;
-    height: 30px;
-    padding: 5px;
+    top: 20px;
+    left: 10px;
+    margin-left: 0;
+    width: 40px;
+    height: 40px;
+    padding: 4px;
+    object-fit: contain;
     cursor: pointer;
-    margin-left: 8px;
     border-radius: 10px;
     transition: background-color 0.15s ease, transform 0.15s ease;
 }
@@ -29,7 +32,6 @@ a{
 }
 .text1:active, .text2:active{
     color: white;
-    
 }
 .vrchnypanel{
     display: flex;
@@ -111,7 +113,7 @@ a{
     align-items: flex-start;
     margin-left: 10px;
     gap: 20px;
-    margin-top: 300px;
+    margin-top: 292px;
 }
 .house, .spravy, .pfp, .viac{
     cursor: pointer;
@@ -172,7 +174,6 @@ a{
     background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888) border-box;
     transition: transform 0.1s ease-in-out;
 }
-
 .user2-name, .user3-name, .user4-name, .user5-name, .user6-name{
     color: white;
     font-family: 'Roboto', sans-serif;
@@ -184,7 +185,6 @@ a{
     margin-left: 400px;
     flex-direction: column-reverse;
     gap: 10px;
-
 }
 .post{
     width: 600px;
@@ -352,7 +352,6 @@ a{
 .spravy-right:hover{
     background-color: #222b2e;
 }
-
 .navrhy-user-full{
     display: flex;
     flex-direction: column;
@@ -394,7 +393,7 @@ a{
     cursor: pointer;
 }
 .navrhy-user-button:hover{
-    color:  rgb(151, 179, 255);
+    color: rgb(151, 179, 255);
 }
 .stories-vrchnypanel{
     display: flex;
@@ -624,8 +623,8 @@ a{
     margin-top: 356px;
 }
 .instagram-2{
-    width: 30px;
-    height: 30px;
+    width: 32px;
+    height: 32px;
 }
 .instagram-2-back{
     width: 40px;
@@ -635,8 +634,8 @@ a{
     align-items: center;
     justify-content: center;
     position: fixed;
-    top: 24px;
-    left: 16px;
+    top: 20px;
+    left: 10px;
     cursor: pointer;
     transition: background-color 0.15s ease, transform 0.1s ease;
 }
@@ -689,7 +688,7 @@ a{
     gap: 8px;
     cursor: pointer;
 }
-.plus-kruh {
+.plus-kruh{
     width: 70px;
     height: 70px;
     border-radius: 50%;
@@ -836,15 +835,19 @@ a{
     flex-direction: row;
     gap: 15px;
     margin-top: 30px;
+    margin-right: 20px;
 }
 .stats-okno{
     display: flex;
     justify-content: center;
     flex-direction: column;
     gap: 10px;
-    padding-left: 24px;
+    flex: 1;
+    min-width: 0;
+    padding-left: 20px;
+    padding-right: 16px;
     background-color: #14191b;
-    width: 402px;
+    width: auto;
     height: 125px;
     border: #293336 1px solid;
     border-radius: 10px;
@@ -927,4 +930,304 @@ a{
 .stats-tabulka-popis{
     color: darkgrey;
     font-size: 15px;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+    margin: 0;
+}
+.instagram{
+    flex-shrink: 0;
+}
+@media (max-width: 1200px){
+    .navrhy{
+        display: none;
+    }
+    .instagram{
+        top: 35px;
+        left: 10px;
+        margin-left: 0;
+        width: 35px;
+        height: 35px;
+        padding: 4px;
+        object-fit: contain;
+    }
+    .line{
+        width: 90%;
+        margin-left: 80px;
+    }
+    .stories{
+        left: 80px;
+    }
+    .stred{
+        margin-left: 80px;
+    }
+    .spravy-right{
+        left: auto;
+        right: 20px;
+        top: auto;
+        bottom: 20px;
+    }
+    .stories-left,
+    .stories-right{
+        display: none;
+    }
+    .sipka-left{
+        left: 20px;
+    }
+    .sipka-right{
+        right: 20px;
+    }
+    .profil-vrch{
+        padding-left: 80px;
+        padding-right: 20px;
+    }
+    .stats-button{
+        width: 100%;
+        max-width: 680px;
+    }
+    .line-2{
+        width: 95%;
+    }
+    .stats-okna{
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .stats-okno{
+        flex: 1 1 220px;
+        min-width: 0;
+        max-width: none;
+        width: auto;
+    }
+}
+@media (max-width: 768px){
+    .instagram{
+        position: static;
+        top: auto;
+        left: auto;
+        width: 35px;
+        height: 35px;
+        padding: 4px;
+        margin-left: 6px;
+        object-fit: contain;
+    }
+    .vrchnypanel{
+        gap: 16px;
+        margin-top: 12px;
+        padding: 0 10px;
+    }
+    .text{
+        margin-left: 0;
+        white-space: nowrap;
+    }
+    .line{
+        width: 100%;
+        margin-left: 0;
+    }
+    .stories{
+        position: static;
+        width: 100%;
+        padding: 8px 10px;
+        gap: 14px;
+        overflow-x: auto;
+    }
+    .user1, .user2, .user3, .user4, .user5, .user6{
+        flex-shrink: 0;
+        margin-top: 0;
+    }
+    .user1-name,
+    .user2-name,
+    .user3-name,
+    .user4-name,
+    .user5-name,
+    .user6-name{
+        white-space: nowrap;
+        font-size: 12px;
+    }
+    .stred{
+        margin-left: 0;
+        margin-top: 14px;
+        padding: 0 10px 85px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .postpanel1{
+        order: 1;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .post{
+        order: 2;
+        width: 100%;
+        height: auto;
+    }
+    .postpanel2{
+        order: 3;
+        position: static;
+        top: auto;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .post-bio{
+        order: 4;
+        position: static;
+        top: auto;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .follow{
+        left: 0;
+        margin-left: auto;
+    }
+    .save-back{
+        margin-left: auto;
+    }
+    .spravy-right{
+        display: none;
+    }
+    .lavypanel, .lavypanel-2{
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        margin: 0;
+        padding: 8px 6px;
+        width: 100%;
+        gap: 6px;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #0b0e0f;
+        border-top: 1px solid #192022;
+        z-index: 100;
+    }
+    .lavypanel a, .lavypanel-2 a{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .houseback, .spravyback, .pfpback, .viacback{
+        margin-top: 0;
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+    }
+    .house, .spravy, .viac{
+        width: 24px;
+        height: 24px;
+    }
+    .pfp{
+        width: 22px;
+        height: 22px;
+    }
+    .stories-vrchnypanel{
+        display: none;
+    }
+    .stories-stred{
+        margin-top: 0;
+        padding: 0;
+        width: 100%;
+        height: 100dvh;
+    }
+    .storie-1{
+        width: 100%;
+        max-width: 100%;
+        height: 100dvh;
+        border-radius: 0;
+    }
+    .storie-1-img, .storie-fade-1, .storie-fade-2{
+        border-radius: 0;
+    }
+    .storie-bar{
+        position: absolute;
+        top: 10px;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 0 14px;
+        z-index: 10;
+    }
+    .line-4{
+        width: 100%;
+    }
+    .storie-vrchny-rad{
+        margin-top: 8px;
+        width: 100%;
+    }
+    .storie-icons{
+        margin-left: auto;
+    }
+    .storie-spodny-rad{
+        position: absolute;
+        bottom: 18px;
+        left: 0;
+        right: 0;
+        margin-top: 0;
+        padding: 0 14px;
+        z-index: 10;
+    }
+    .sipka-left{
+        left: 10px;
+        z-index: 15;
+    }
+    .sipka-right{
+        right: 10px;
+        z-index: 15;
+    }
+    .instagram-2-back{
+        display: none;
+    }
+    .profil-vrch{
+        padding: 20px 15px;
+    }
+    .profil-kontainer-1{
+        flex-direction: column;
+        text-align: center;
+    }
+    .profil-pfp{
+        width: 100px;
+        height: 100px;
+    }
+    .stats-button{
+        width: 100%;
+    }
+    .line-2{
+        width: 100%;
+    }
+    .spodny-text-1, .spodny-text-2{
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+    .profil-spodok{
+        padding-bottom: 80px;
+    }
+    .stats-full{
+        margin-left: 0;
+        padding: 15px;
+        padding-bottom: 80px;
+    }
+    .stats-vrch-text{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .stats-okno{
+        max-width: 100%;
+    }
+    .stats-tabulka-full{
+        overflow-x: auto;
+    }
+    .stats-spodok{
+        margin-right: 0;
+    }
 }
